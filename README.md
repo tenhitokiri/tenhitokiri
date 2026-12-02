@@ -8,7 +8,7 @@ Venezuelan, based in Colombia 🇨🇴 · working remotely with US companies</p>
 
 I design and lead software platforms, and lately that mostly means **AI agents**: systems that read documents, review code, check quality and report on delivery, working next to the engineers who build the product.
 
-Today I'm a **Technical Manager at Avanto** (Tampa, FL), where I lead technical delivery for an 18-engineer team on **Strata**, an AI-native B2B platform for the commercial furniture industry. Before that I spent four years as VP of Engineering and Principal Tech Architect at AgenticDream, the firm that built Strata and other US SaaS products: I architected the platform and its agent ecosystem.
+Today I'm a **Technical Manager at Avanto** (Tampa, FL), where I lead technical delivery for an 18-engineer team on **Strata**, an AI-native B2B platform for the commercial furniture industry. Before that I spent four years as Technical Manager at AgenticDream, the firm that built Strata and other US SaaS products. It was a VP-level scope in practice: I led engineering org-wide and architected the platform and its agent ecosystem.
 
 What I care about:
 - **AI that earns its place in the workflow**: agents with clear contracts, quality gates and humans in the loop
