@@ -1,108 +1,59 @@
-![Hi, I'm Christian](https://github.com/tenhitokiri/tenhitokiri/blob/main/assets/hi-thk.gif)
+<h2 align="center">Hi, I'm Christian 👋</h2>
+<p align="center"><b>Engineering leader · AI platform architect · 20+ years building software</b><br>
+Venezuelan, based in Colombia 🇨🇴 · working remotely with US companies</p>
 
-<h2 align="center">
-Full Stack Developer :heart: from Venezuela to :earth_americas:
-</h2>
+---
 
-&nbsp;&nbsp;
-## :star: About Me:
+### About me
 
-<p>
-Having over 20 years working in IT, I graduated in 2007 and loved my career even before starting it and getting my college degree. I have plenty of knowledge beyond IT such as Sales, Accounting, Management, HR, inventory, problem solving, etc. I'm experienced in technologies like JavaScript, Docker, MySQL, GitLab CI/CD. web deployment, Linux servers, Virtual Machines, Containers, ERP, CRM. I’m highly proficient in managing and mentoring multi disciplinary teams, with effective communication and teamwork. I’m a self taught tech lover who likes new challenges and ways to innovate.
-</p>
+I design and lead software platforms, and lately that mostly means **AI agents**: systems that read documents, review code, check quality and report on delivery, working next to the engineers who build the product.
 
-```javascript
-const aboutMe = {
-   pronouns: "he" | "him",
-   code: [Javascript, Typescript, HTML, CSS, PHP, PYTHON],
-   technologies: {
-      frontEnd: {
-         js: ["React", "Redux", "Angular"],
-         css: ["Bootstrap", "Material UI", "Styled Components"]
-      },
-      backEnd: {
-         js: ["Node", "Express"],
-         PHP: ["SlimPHP"],
-         PYTHON: ["Flask"],
-      },
-      SysAdmin: {
-         Containers: ["Docker", "Swarm", "Docker Compose", "Docker Registry", "Portainer"],
-         CI/CD: ["Gitlab CI", "GitLab Runners"],
-         Testing: ["Jest"],
-         Monitoring: ["Prometheus", "Graphana", "Traefik"],
-      },
-      databases: ["MongoDB", "PostgreSQL", "MySQL", "MSSQL"],
-   },
-   currentOccupation: ["Student at Henry", "Student at Platzi", "Freelancer developer", "IT Consultant"],
-   currentlyLearning: ["NestJS", "Golang", "NextJS", "Java"],
-};
-```
-## :star: Languages and Tools:
+Today I'm a **Technical Manager at Avanto** (Tampa, FL), where I lead technical delivery for an 18-engineer team on **Strata**, an AI-native B2B platform for the commercial furniture industry. Before that I spent four years as VP of Engineering and Principal Tech Architect at AgenticDream, the firm that built Strata and other US SaaS products: I architected the platform and its agent ecosystem.
 
-<p>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg"></code>
-  <code><img width="10%" height="50px" src="https://github.com/tenhitokiri/tenhitokiri/blob/main/logos/1200px-Devicon-css3-plain.svg.png"></code>
-  <code><img width="10%" height="50px" src="https://github.com/tenhitokiri/tenhitokiri/blob/main/logos/javascript-1.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/getbootstrap/getbootstrap-ar21.svg"></code>
-  <code><img width="10%" height="50px" src="https://github.com/tenhitokiri/tenhitokiri/blob/main/logos/material-ui-1.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/reactjs/reactjs-ar21.svg"></code>
-  <code><img width="10%" height="45" src="https://cdn.worldvectorlogo.com/logos/redux.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/nodejs/nodejs-ar21.svg"></code>
-  <code><img  width="10%" height="50px" src="https://github.com/tenhitokiri/tenhitokiri/blob/main/logos/expressjs.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/postgresql/postgresql-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/sequelizejs/sequelizejs-ar21.svg"></code>
-  <br />
-</p>
+What I care about:
+- **AI that earns its place in the workflow**: agents with clear contracts, quality gates and humans in the loop
+- **Measured delivery**: DORA metrics, PRD-first planning, written standards over tribal knowledge
+- **Boring, reliable infrastructure**: IaC, CI/CD, cost governance
 
-&nbsp;
+### Work highlights (2022 – today)
 
-## :pushpin: My Projects
+| | |
+|---|---|
+| 🤖 **Agentic engineering** | ~50 packaged Claude Code agents (78 skills) for grooming, PR review, QA, releases and delivery reporting; a 5-agent quality swarm on the Claude Agent SDK + LangGraph; 4 MCP servers |
+| 🏗️ **Platform architecture** | Strata's GraphQL gateway and microservices (NestJS / TypeScript), agentic OCR document pipeline, Medallion data lake on AWS, ERP integration layer |
+| 📈 **Delivery & governance** | Org-wide DORA measurement, PRD standard (25+ PRDs), engineering standards for a 200+ repo org, AWS cost review and reduction plan |
+| 🗂️ **CRM SaaS (US)** | Next-gen GraphQL service, analytics module and large-scale data migration for a CRM platform for manufacturers' reps (2022 – 2025) |
 
-<h3>Henry Group Project</h3>
-<p>
-  <a><img src="https://github.com/tenhitokiri/tenhitokiri/blob/main/images/henry-pf-1.png"></a>
-  <a><img src="https://github.com/tenhitokiri/tenhitokiri/blob/main/images/henry-pf-2.png"></a>
-  <a><img src="https://github.com/tenhitokiri/tenhitokiri/blob/main/images/henry-pf-3.png"></a>
-  <a><img src="https://github.com/tenhitokiri/tenhitokiri/blob/main/images/henry-pf-4.png"></a>
-</p>
+> Most of this work lives in private client repositories, so the activity graph here shows only part of it.
 
-<h3>Henry Individual Project</h3>
-<p>
-  <a><img src="https://github.com/tenhitokiri/tenhitokiri/blob/main/images/henry-pi-1.png"></a>
-  <a><img src="https://github.com/tenhitokiri/tenhitokiri/blob/main/images/henry-pi-2.png"></a>
-  <a><img src="https://github.com/tenhitokiri/tenhitokiri/blob/main/images/henry-pi-3.png"></a>
-  <a><img src="https://github.com/tenhitokiri/tenhitokiri/blob/main/images/henry-pi-4.png"></a>
+### Tech I use
 
-</p> 
-&nbsp;
+**AI / agents:** LangGraph · Claude Agent SDK · Claude Code · MCP · AWS Bedrock · LlamaIndex · RAG  
+**Backend:** TypeScript · Node.js · NestJS · GraphQL · Python · FastAPI · PHP  
+**Cloud & infra:** AWS (ECS, Lambda, S3, SQS, EventBridge, OpenSearch) · Terraform · Docker · GitHub Actions · CodePipeline  
+**Data:** PostgreSQL · MySQL · SQL Server · OpenSearch · Redis · Kafka  
+**Frontend & QA:** React · Next.js · Playwright · Cypress
 
-<h3>Prev projects</h3>
-<ul>
-<li>Implemented Virtual machines  on several clinics to improve remote assistance and updates (using VirtualBox).</li>
+### Certifications
 
-<li>Created a web app to remotely reserve Operating Rooms and to payment list for the surgeons on  a clinic (using php and mysql) </li>
+**18 Anthropic certifications (May 2026)**: Building with the Claude API, Model Context Protocol (intro & advanced), Claude Code in Action, Claude with Amazon Bedrock, Claude with Google Vertex AI, Agent Skills, Subagents, AI Fluency and more.
 
-<li>Updated an administrative system named AdaptaPro according to the client (Tornillos Julio, C.A.) to improve sales and inventory management (using mysql and C)</li>
+### Earlier work (2005 – 2021)
 
-<li>Online Residential Management App: developed with php & MySQL. </li>
+- **Servicios Acero Global** (2017 – 2021): senior backend developer. ERP/CRM automation, Docker microservices, CI/CD, backup and recovery policies
+- **Sistemas Integrales Sparrow** (2015 – 2016): backend developer. Query optimisation, introduced Git
+- **IT manager / service provider** (2014 – 2017) for a private clinic and retail clients
+- **Independent IT consultant** (2005 – 2014), including:
+  - An operating-room booking and surgeon-payment web app for a clinic (PHP, MySQL)
+  - Virtual machines across several clinics for remote support and updates
+  - Sales and inventory customisation of the AdaptaPro admin system for Tornillos Julio, C.A. (MySQL, C)
+  - Websites and a classified-ads system for Nueva Prensa de Guayana and Nueva Prensa de Oriente (PHP, Apache, MySQL)
+  - A settlement and seniority-pay system for Frigoríficos Ordaz, S.A. (PHP, MySQL)
+  - A Linux (SUSE) migration of the in-house admin system at Hierros San Félix
+  - Serlu, an online student-services app for UNEG (PHP, SQL Server)
 
-<li>Web page for Nueva Prensa de Guayana & Nueva Prensa de Oriente: 2 newspapers near my living area, developed in PHP, Apache & MySql.</li>
+The public repos below are mostly practice and learning projects from 2016 – 2023 (Python/Flask, Node.js, Docker, GraphQL, Go, React).
 
-<li>Classified ad system: for the same previous newspapers, developed in PHP, Apache, MySql & QuarkXpress.</li>
+### Contact
 
-<li>Settlement and seniority payment system: developed for Frigorificos Ordaz, S.A using PHP, Apache & MySql. </li>
-
-<li>Implemented  an inhouse developed administrative system for Hierros San Felix on Suse Linux Enterprise Desktop v11 using WINE.</li>
-
-<li>Developed a system to automate a military (national guard) operation base using PHP, Apache & Sql Server, sadly couldn't implement it.</li>
-
-<li>Online College services app (Serlu): developed for my college (UNEG) using PHP, Apache & Sql Server. </li>
-</ul>
-
-## :paperclip: How to reach me:
-<span >
-<a href="https://www.linkedin.com/in/christian-mejia-developer/" ><img width="5%" src="https://github.com/tenhitokiri/tenhitokiri/blob/main/logos/linkedin-icon.png"> &nbsp;
-<a href="mailto:tenhitokiri@gmail.com" ><img width="5%" src="https://github.com/tenhitokiri/tenhitokiri/blob/main/logos/gmail-icon%20green.png">
-</span>
+[LinkedIn](https://www.linkedin.com/in/christian-mejia-developer) · [Email](mailto:christian.a.mejia.g@gmail.com)
